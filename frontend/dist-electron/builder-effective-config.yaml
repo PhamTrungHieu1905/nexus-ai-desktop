@@ -1,0 +1,18 @@
+directories:
+  output: dist-electron
+  buildResources: build
+appId: com.nexus.ai
+productName: Nexus AI
+files:
+  - filter:
+      - dist/**/*
+      - electron/**/*
+      - package.json
+asar: true
+win:
+  target: nsis
+  icon: electron/icon.ico
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+electronVersion: 28.3.3
